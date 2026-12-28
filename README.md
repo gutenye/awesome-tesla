@@ -27,6 +27,7 @@
 - [TeslaChargePortOpener](https://github.com/fredilarsen/TeslaChargeDoorOpener) - Arduino sketch for opening the charge door by RF. Easy build.
 - [TeslaWraps](https://teslawraps.design) - Browser Tesla wrap designer; core editing + PNG export free without account (optional AI credits).
 - [Lyriso](https://lyriso.app/) - Free synced lyrics in the Tesla browser on vehicles that support Fleet Telemetry.
+- [ViewIn](https://viewin.net) - YouTube, live TV, your own IPTV list, Plex and Jellyfin, radio and podcasts in the Tesla browser; on the road, for passengers only. Radio, podcasts and an hour a day of live TV are free, the rest is paid.
 
 ## Projects
 
